@@ -1666,6 +1666,8 @@ vampiresgift=Cadeau des vampires
 leatherdashers=Bottes de course en cuir
 zephyrcharm=Charme du zéphyr
 pheasantfeather=Plume de faisan
+zephyrfan=Éventail du zéphyr
+thornwindfan=Éventail du vent d'épines
 zephyrboots=Bottes du zéphyr
 windboots=Bottes du vent
 hoverboots=Bottes de lévitation
@@ -1769,6 +1771,9 @@ dragoneyes=Yeux de dragon
 corruptionincarnate=Corruption incarnée
 spiritboard=Planche de ouija
 guardianbracelet=Bracelet du gardien
+sanctuarybracelet=Bracelet sanctuaire
+aegisfan=Éventail protecteur
+// Protecteur est choisi car Éventail égide ne se dit tout simplement pas, le sens reste conservé.
 secondwindcharm=Charme du second souffle
 summonersbestiary=Bestiaire de l'invocateur
 spiritgreaves=Jambières spirituelles
@@ -2436,6 +2441,7 @@ frostset=Les attaques de mêlée ralentissent\net infligent 15 dégâts à la ci
 glacialhelmetset=Les attaques de mêlée projettent une stalactite.
 glacialcircletset=Les attaques des invocations ralentissent la cible.
 dryadset=En étant hors combat, gagnez jusqu'à 3 charges d'écorce qui accordent 10 points d'armure chacune, mais perdez 1 cumul à chaque fois que vous êtes touché.
+dryadhatset=Tous les effets positifs et négatifs appliqués par les glyphes durent deux fois plus longtemps.
 myceliumhoodset=Maintenez enfoncé [input=setability] pour vous ancrer au sol\net obtenir +100% de vitesse d'attaque à distance.
 myceliumscarfset=Chaque coup porté aux ennemis confère +0.5%\nde vitesse de déplacement cumulable jusqu'à 100.
 agedchampionset1=Augmente les chances de coup critique de mêlée et confère une régénération de résilience lorsque la santé est au maximum.
@@ -2602,6 +2608,7 @@ essenceofdeathtip1=Les essences de vie sont converties en essences de mort
 essenceofdeathtip2=Tous les glyphes créés avec des essences de mort ont des effets alternatifs
 spiritboardtip=Les attaques appliquent 1 charge supplémentaire de Dryade hantée
 guardianbracelettip=Augmente considérablement les dégâts et la vitesse de déplacement pendant un court instant après avoir bloqué parfaitement une attaque
+sanctuarybracelettip=Bloquer parfaitement une attaque augmente également considérablement la régénération de points de vie pendant la même durée
 secondwindcharmtip1=Augmente les charges de sprint de 1
 secondwindcharmtip2=Être touché pendant que votre sprint est en cours de recharge le réinitialise instantanément
 summonersbestiarytip=Gagnez 5% de dégâts supplémentaires pour chaque invocation différente que vous possédez
@@ -2715,7 +2722,7 @@ emeraldstafftip2=[input=mouse2] Dépensez <value> essence de vie pour lancer un 
 emeraldstafftip3=Les joueurs et les colons bénéficient d'une amélioration des chances de coup critique lorsqu'ils se trouvent à l'intérieur d'un glyphe d'émeraude actif.
 emeraldstaffdeathessencetip1=[input=mouse1] Libère un gaz toxique qui génère de l'essence de mort lorsqu'il touche sa cible.
 emeraldstaffdeathessencetip2=[input=mouse2] Dépensez <value> essence de mort pour lancer un glyphe d'émeraude mortel sur le sol.
-emeraldstaffdeathessencetip3=Les ennemis qui se tiennent dans le glyphe d'émeraude subiront <fulldamage> dégâts sur <duration> secondes.
+emeraldstaffdeathessencetip3=Les ennemis qui se tiennent dans le glyphe d'émeraude mortel subiront <damage> dégâts par seconde.
 topazstaffdeathessencetip1=[input=mouse1] Les projectiles rebondissent sur les murs et ont une chance de générer de l'essence de mort lorsqu'ils touchent leur cible.
 topazstafftip1=[input=mouse1] Les projectiles rebondissent sur les murs et ont une chance de générer de l'essence de vie lorsqu'ils touchent leur cible.
 topazstafftip2=[input=mouse2] Dépensez <value> essence de vie pour lancer un glyphe de topaze au sol.
@@ -2757,6 +2764,7 @@ iciclestafftip=Tire des stalactites à toute vitesse
 boxingglovetip=Ne fait pas très mal, mais a un\ngrand effet de repoussement.
 sprinttip=Équipez et maintenez [input=trinketability] pour courir
 zephyrcharmtip=Augmente l'endurance de 50%
+pheasantfeathertip=Augmente la régénération d'endurance de 50%
 zephyrbootstip=Courez plus rapidement et plus loin
 windbootstip=Foncez à toute vitesse
 ghostbootstip=Effectuez un sprint plus rapide et plus loin
@@ -3162,7 +3170,7 @@ butterflytip=Peut être relâché à tout moment
 fireflytip=Peut être relâchée ou placée dans un bocal en verre
 apiaryframetip=Placez-le dans une ruche pour augmenter la production de miel
 gatewaytablettip=Placez-la dans l'autel déchu pour l'activer
-canbeupgradedtip=Peut être amélioré
+canbeupgradedtip=Peut être amélioré(e)
 recipebooktip=Permet de consulter toutes les recettes
 voidpouchtip=Une petite pochette personnelle
 voidbagtip=Une grande pochette personnelle
@@ -3531,6 +3539,7 @@ maxmanaflat=Mana max <mod>
 
 lifeessencegain=Gain d'essence de vie <mod>%
 lifeessenceduration=Durée de l'essence de vie <mod>%
+glyphduration=Durée du glyphe <mod>%
 
 basehealthregen=Régénération de santé hors combat <mod>%
 basehealthregenflat=Régénération de santé hors combat <mod>
