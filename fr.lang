@@ -1625,6 +1625,7 @@ slimecanister=Réservoir à slime
 necroticbow=Arc nécrotique
 reanimationbow=Arc de réanimation
 stabbybush=Buisson poignardeur
+// Lacérant est remplacé par stab qui signifie poignarder afin de conserver le sens original et en adéquation avec les autres mots utilisés dans le reste du fichier.
 bashybush=Buisson bagarreur
 vulturestaff=Bâton de vautour
 piratehook=Crochet du pirate
@@ -2614,7 +2615,7 @@ secondwindcharmtip2=Être touché pendant que votre sprint est en cours de recha
 summonersbestiarytip=Gagnez 5% de dégâts supplémentaires pour chaque invocation différente que vous possédez
 spiritgreavestip=Gagnez 5 points de résilience chaque fois que vous utilisez un accessoire de sprint
 cavelingsfoottip=La vitesse de déplacement est augmentée de 1% pour chaque 1% de santé manquante
-cavelingscollectiontip=Vous infligez 0,3% de dégâts supplémentaires pour chaque emplacement d'inventaire rempli
+cavelingscollectiontip=Vous infligez 0.3% de dégâts supplémentaires pour chaque emplacement d'inventaire rempli
 voodooshieldtip=Réduit de moitié tous les dégâts, puis les transfère à un allié si possible
 ringoffiretip=Une aura de feu brûle autour de vous et des alliés proches
 ringofwatertip=Une aura d'eau vous éclabousse vous et vos alliés proches
@@ -3822,7 +3823,7 @@ spiderkinwarrior=Guerrier arachnéen
 spiderkinarcher=Archer arachnéen
 spiderkinmage=Mage arachnéen
 cryptvampire=Vampire de crypte
-stabbybush=Buisson lacérant
+stabbybush=Buisson poignardeur
 bashybush=Buisson bagarreur
 mosquito=Moustique
 mosquitoegg=Œuf de moustique
@@ -3911,7 +3912,7 @@ sentientsword=Épée consciente
 babysnowman=Bébé bonhomme de neige
 babycrawlingzombie=Bébé zombie rampant
 playerpoisonslime=Slime empoisonné
-stabbybushfollowingmob=Buisson lacérant
+stabbybushfollowingmob=Buisson poignardeur
 bashybushfollowingmob=Buisson bagarreur
 playervulturehatchling=Jeune vautour
 ghostship=Navire fantôme
@@ -7660,6 +7661,7 @@ onlyinmenu=Ne peut être effectué en jeu
 vsync=Activer VSync
 smoothlight=Éclairage progressif
 fogofwarclouds=Nuages du brouillard de guerre
+roundedparticlelights=Éclairage arrondi des particules
 perffocus=Économiser les performances en cas de changement de fenêtre
 wavygrass=Mouvement de l'herbe
 densegrass=Herbe dense
@@ -8077,7 +8079,7 @@ challengecompleted=Vous avez terminé <challenge> dans le [[Journal d'aventure]]
 challengerewardavail=Une récompense est disponible dans le [[Journal d'aventure]] - <journal>
 killzombies=[mob=zombie] Tuer 25 zombies (forêt)
 capturecow=[item=rope] Capturer une vache avec une corde (forêt)
-defeatstabby=[mob=stabbybush] Vaincre le buisson lacérant
+defeatstabby=[mob=stabbybush] Vaincre le buisson poignardeur
 usemysteriousportal=[item=mysteriousportal] Utiliser le portail mystérieux
 beatabear=[mob=grizzlybear] Vaincre un ours
 mineorewithexplosive=[item=ironbomb] Miner avec des explosifs (cavernes de la forêt)
